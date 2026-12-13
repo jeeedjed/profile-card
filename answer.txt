@@ -1,0 +1,17 @@
+
+answer: 
+Q1. Why does React Native use View and Text instead of div and p?
+
+Because React Native is not for websites. this made for mobile apps and to be use in android or ios. 
+
+Q2. Why do we use StyleSheet.create() instead of plain JavaScript objects?
+
+It puts all the styles in one place and gives them names, so the code is
+easier to change. It also shows an error if I make a mistake
+in a style name.
+
+Q3. What is the default flexDirection in React Native, and how is it
+different from the web?
+
+The default is column, so items go from top to bottom. In the web the
+default is row, so items go from left to right.
